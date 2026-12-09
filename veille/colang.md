@@ -7,7 +7,7 @@ tags:
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T18:10:00+01:00'
+  at: '2026-12-09T19:20:00+01:00'
 sources:
 - id: colang-docs
   resource: https://docs.nvidia.com/nemo/guardrails/configure-guardrails/colang.md
@@ -20,6 +20,6 @@ Colang décrit des interactions comme des séquences d'événements regroupées 
 
 # Pertinence pour le projet
 
-Source d'inspiration pour la partie « matcher des situations » du DSL, notamment le matching partiel sur les paramètres d'un événement.
+Source d'inspiration pour la partie « matcher des situations » du DSL, notamment le matching partiel sur les paramètres d'un événement. NeMo Guardrails propose aussi un middleware pour LangChain : voir [LangChain v1](/stack/langchain-middleware.md).
 
 [^colang-docs]: Documentation NeMo Guardrails

@@ -7,7 +7,7 @@ tags:
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T18:10:00+01:00'
+  at: '2026-12-09T19:20:00+01:00'
 x-align-decision-status: proposed
 x-align-origin: conversation de conception, 8-9 décembre 2026
 ---
@@ -18,7 +18,7 @@ Presque chaque brique existe déjà ([veille](/veille/index.md)) : enforcement �
 
 # Décision
 
-Port backend de politiques (Cedar, Dogwood, Greenlight) et port backend d'optimisation des hints (GEPA, ACE). L'effort propre porte sur la gouvernance unifiée, les packs portables et le pipeline d'investigation.
+Port backend de politiques (Cedar, Dogwood, Greenlight, AgentCore Policy) et port backend d'optimisation des hints (GEPA, ACE). L'effort propre porte sur la gouvernance unifiée, les packs portables et le pipeline d'investigation. Candidats par port : [carte des dépendances](/architecture/dependances.md).
 
 # Alternatives écartées
 

@@ -7,7 +7,7 @@ tags:
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T18:10:00+01:00'
+  at: '2026-12-09T19:20:00+01:00'
 ---
 
 # Le cœur (domaine pur, sans I/O)
@@ -23,7 +23,7 @@ generated:
 
 # Adaptateurs entrants
 
-Natifs (hooks Claude Code, plugin opencode, middleware de frameworks), SDK custom pour un agent perso, proxy compatible OpenAI (universel, via `base_url`), proxy MCP. Leurs capacités : [matrice](/architecture/adaptateurs.md).
+Natifs (hooks Claude Code, plugin opencode, middleware de frameworks), SDK custom pour un agent perso, proxy compatible OpenAI (universel, via `base_url`), proxy MCP. Leurs capacités : [matrice](/architecture/adaptateurs.md). Briques candidates pour chaque port : [carte des dépendances](/architecture/dependances.md).
 
 # Principes
 

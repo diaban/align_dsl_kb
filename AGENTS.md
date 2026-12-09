@@ -23,3 +23,5 @@ Ce dépôt est un bundle OKF v0.3. Ce fichier n'a pas de champ `type` : il n'est
 | `x-align-experiment-status` | `planned`, `running`, `done` | Avancement d'une expérience |
 | `x-align-next-step` | texte | Prochaine action pour lever une question |
 | `x-align-origin` | texte | D'où vient l'information (conversation, expérience…) |
+| `x-align-port` | texte | Port de l'architecture servi par une brique de la stack |
+| `x-align-dependency-status` | `candidate`, `evaluating`, `adopted`, `rejected` | Statut d'une dépendance potentielle |

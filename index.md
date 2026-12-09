@@ -12,7 +12,8 @@ description: Vision, hypothèses, architecture, décisions, expériences et veil
 
 ## Comprendre
 - [Glossaire](/glossaire/index.md) — vocabulaire partagé
-- [Architecture](/architecture/index.md) — fonctionnelle, technique, boucle d'apprentissage, mesure, adaptateurs
+- [Architecture](/architecture/index.md) — fonctionnelle, technique, dépendances, boucle d'apprentissage, mesure, adaptateurs
+- [Stack](/stack/index.md) — briques candidates pour développer chaque port (SDK, frameworks, proxy, politiques, télémétrie, évals)
 
 ## Décider et apprendre
 - [Décisions (ADR)](/decisions/index.md) — décisions prises ou proposées, jamais réécrites
@@ -20,5 +21,5 @@ description: Vision, hypothèses, architecture, décisions, expériences et veil
 - [Questions ouvertes](/questions/index.md) — backlog des inconnues, chacune avec sa prochaine étape
 
 ## Contexte
-- [Veille](/veille/index.md) — l'existant, ce qu'on réutilise, ce qui nous différencie
+- [Veille](/veille/index.md) — projets similaires, standards, recherche, ce qui nous différencie
 - [Modes d'échec](/modes-echec/index.md) — bibliothèque partagée des échecs d'agents diagnostiqués
