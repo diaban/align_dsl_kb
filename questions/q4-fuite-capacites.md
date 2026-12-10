@@ -7,14 +7,20 @@ tags:
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T18:10:00+01:00'
-x-align-next-step: Lister les capacités sensibles et, pour chacune, la protection système correspondante.
+  at: '2026-12-10T19:45:00+01:00'
+sources:
+- id: actplane
+  resource: https://arxiv.org/abs/2606.25189
+  title: 'ActPlane: Programmable OS-Level Policy Enforcement for Agent Harnesses'
+x-align-next-step: Lister les capacités sensibles et leur protection système ; évaluer Strands Box.
 ---
 
 # Contexte
 
-Analyser les commandes shell reste incomplet. Le sandbox au niveau du système et la protection du dépôt de règles contre l'agent sont probablement indispensables.
+Analyser les commandes shell reste incomplet. ActPlane montre que les garde-fous au niveau des appels d'outils ratent les actions système indirectes, comme un commit déclenché depuis un script écrit plus tôt par l'agent, et plaide pour un enforcement au niveau du système d'exploitation[^actplane]. Candidat côté AWS : [Strands Box](/stack/strands-box.md). La protection du dépôt de règles contre l'agent reste nécessaire.
 
 # Prochaine étape
 
-Lister les capacités sensibles et, pour chacune, la protection système correspondante.
+Lister les capacités sensibles et, pour chacune, la protection système correspondante ; évaluer Strands Box.
+
+[^actplane]: ActPlane

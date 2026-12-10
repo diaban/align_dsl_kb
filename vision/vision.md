@@ -7,7 +7,7 @@ tags:
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T18:10:00+01:00'
+  at: '2026-12-10T19:45:00+01:00'
 x-align-confidence: medium
 x-align-origin: conversation de conception, 8-9 décembre 2026
 ---
@@ -39,6 +39,7 @@ Le tout dans une [architecture hexagonale](/architecture/technique.md) : un adap
 - Mettre un LLM sur le chemin critique ([ADR-002](/decisions/adr-002-pas-de-llm-chemin-critique.md)).
 - Un plugin Claude Code centré sur les irritants ([ADR-007](/decisions/adr-007-perimetre-projet-de-base.md)).
 - Remplacer les tests et les évals : la couche les complète.
+- Reconstruire l'enforcement et sa boucle : ils sont délégués ([ADR-009](/decisions/adr-009-deleguer-enforcement.md)).
 
 # Critères d'arrêt
 
@@ -46,4 +47,4 @@ Le tout dans une [architecture hexagonale](/architecture/technique.md) : un adap
 
 # Ce que le projet réutilise plutôt que reconstruire
 
-Voir [veille](/veille/index.md) et [ADR-005](/decisions/adr-005-reutiliser-backends-existants.md). La différenciation visée : une gouvernance unifiée des règles (proposer / approuver, shadow, holdout, élagage), des packs portables entre hôtes, et le pipeline d'investigation avec données synthétiques et bibliothèque de modes d'échec partagée.
+Voir [veille](/veille/index.md), [ADR-005](/decisions/adr-005-reutiliser-backends-existants.md) et [ADR-009](/decisions/adr-009-deleguer-enforcement.md). Le cœur du produit est le steering (hints, `modify`, contexte) : une boucle empirique, une gouvernance unifiée, des packs portables entre hôtes et le pipeline d'investigation. Détail : [positionnement](/vision/positionnement.md).

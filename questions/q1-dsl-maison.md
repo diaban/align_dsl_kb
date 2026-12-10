@@ -1,20 +1,20 @@
 ---
 type: Open Question
 title: Q1 — DSL maison ou langages existants ?
-description: Faut-il un DSL propre au projet, ou Cedar / Dogwood pour l'enforcement et du Python embarqué pour les hints suffisent-ils ?
+description: Faut-il un DSL propre au projet, ou Dogwood étendu d'un effet hint suffit-il ?
 tags:
 - question
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T18:10:00+01:00'
-x-align-next-step: Écrire 10 règles réelles dans Dogwood et dans un Python embarqué ; lister ce qui ne s'exprime pas bien.
+  at: '2026-12-10T19:45:00+01:00'
+x-align-next-step: Mener EXP-002.
 ---
 
 # Contexte
 
-Un DSL maison coûte cher (parseur, outillage, débogage, documentation). Cedar et Dogwood couvrent l'enforcement, avec des conditions sur l'historique pour Dogwood ; un style Python embarqué (comme Invariant) couvre la détection de situations.
+Un DSL maison coûte cher (parseur, outillage, débogage, documentation). La piste privilégiée est désormais [Dogwood](/stack/dogwood.md) pour l'enforcement, étendu d'un effet `hint` compilé vers Dogwood pur ([ADR-010](/decisions/adr-010-extension-hint-dogwood.md)). Reste à savoir si la compilation suffit ou si un fork de la grammaire est nécessaire.
 
 # Prochaine étape
 
-Écrire 10 règles réelles dans Dogwood et dans un Python embarqué ; lister ce qui ne s'exprime pas bien.
+Mener [EXP-002](/experiences/exp-002-dle-steering.md).

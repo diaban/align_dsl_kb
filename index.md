@@ -8,11 +8,12 @@ description: Vision, hypothèses, architecture, décisions, expériences et veil
 
 ## Vision
 - [Vision du produit](/vision/vision.md) — problème, proposition, non-objectifs
+- [Positionnement](/vision/positionnement.md) — ce qui manque à l'existant, ce que le produit ajoute
 - [Hypothèses](/vision/index.md) — ce que le projet doit prouver
 
 ## Comprendre
 - [Glossaire](/glossaire/index.md) — vocabulaire partagé
-- [Architecture](/architecture/index.md) — fonctionnelle, technique, dépendances, boucle d'apprentissage, mesure, adaptateurs
+- [Architecture](/architecture/index.md) — fonctionnelle, technique, dépendances, auto-hébergement, boucle d'apprentissage, mesure, adaptateurs
 - [Stack](/stack/index.md) — briques candidates pour développer chaque port (SDK, frameworks, proxy, politiques, télémétrie, évals)
 
 ## Décider et apprendre

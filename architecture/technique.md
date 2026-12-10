@@ -7,7 +7,7 @@ tags:
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T19:20:00+01:00'
+  at: '2026-12-10T19:45:00+01:00'
 ---
 
 # Le cœur (domaine pur, sans I/O)
@@ -98,7 +98,7 @@ flowchart LR
 
 # Mises à jour prévues
 
-- Port sortant **backend de politiques** (Cedar, Dogwood ou Greenlight) auquel le moteur délègue l'enforcement, et port **backend d'optimisation** (GEPA ou ACE) pour les hints ([ADR-005](/decisions/adr-005-reutiliser-backends-existants.md)).
+- Port sortant **backend de politiques** auquel le moteur délègue l'enforcement : Dogwood Local Engine en auto-hébergé, Greenlight ou AgentCore sur AWS ([ADR-009](/decisions/adr-009-deleguer-enforcement.md)) ; le même moteur sert de détecteur pour le steering via des politiques consultatives ([ADR-010](/decisions/adr-010-extension-hint-dogwood.md)). Port **backend d'optimisation** (GEPA ou ACE) pour les hints ([ADR-005](/decisions/adr-005-reutiliser-backends-existants.md)).
 - Port **simulateur** (utilisateur simulé, environnements simulés) pour le synthétique.
 - Composant **mesure et holdout** qui répartit le trafic et nourrit l'élagage.
 - Adaptateur **proxy MCP**.

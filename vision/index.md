@@ -1,6 +1,7 @@
 # Vision
 
 - [Vision du produit](/vision/vision.md) — problème, proposition, non-objectifs, critères d'arrêt
+- [Positionnement](/vision/positionnement.md) — ce qui manque à l'existant, ce que le produit ajoute
 
 ## Hypothèses
 - [H1 — Les hints contextuels réduisent la récidive](/vision/h1-hints-contextuels.md)

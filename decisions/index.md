@@ -10,3 +10,5 @@ Une ADR acceptée n'est jamais réécrite : on la remplace par une nouvelle et o
 - [ADR-006 — Un cas unique déclenche une investigation](/decisions/adr-006-cas-unique-investigation.md) — accepted
 - [ADR-007 — Rester sur le projet de base](/decisions/adr-007-perimetre-projet-de-base.md) — accepted
 - [ADR-008 — Knowledge base au format OKF v0.3 versionnée avec git](/decisions/adr-008-kb-okf.md) — accepted
+- [ADR-009 — Déléguer l'enforcement, concentrer le produit sur le steering](/decisions/adr-009-deleguer-enforcement.md) — proposed
+- [ADR-010 — Étendre Dogwood avec un effet hint, compilé vers Dogwood pur](/decisions/adr-010-extension-hint-dogwood.md) — proposed

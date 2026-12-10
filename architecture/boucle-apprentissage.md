@@ -8,7 +8,7 @@ tags:
 status: draft
 generated:
   by: claude/opus-5.5
-  at: '2026-12-09T18:10:00+01:00'
+  at: '2026-12-10T19:45:00+01:00'
 ---
 
 # Déclencheurs
@@ -58,3 +58,17 @@ Un cas unique peut révéler un problème de fond ([H5](/vision/h5-cas-unique.md
 5. **Capitalisation** : la règle vise la famille de cas ; le jeu synthétique rejoint le [set d'alignement](/glossaire/set-alignement.md) ; le mode d'échec rejoint la [bibliothèque](/modes-echec/index.md).
 
 Pièges : scénarios trop propres (ancrer sur de vraies traces, vérifier un échantillon à la main) ; biais circulaire (modèles différents pour générer et juger, labels humains) ; surapprentissage déplacé sur le synthétique (garder une partie de côté).
+
+# Deux voies de validation
+
+- **Enforcement** : délégué ([ADR-009](/decisions/adr-009-deleguer-enforcement.md)). Avec Greenlight, sa propre boucle prouve les propriétés. En auto-hébergé, rédaction par LLM puis validation par replay avec la CLI Dogwood, sans preuve formelle ([Q8](/questions/q8-preuves-auto-hebergees.md)).
+- **Steering** : notre cœur. Un hint ne se prouve pas, il se mesure : évals sur plusieurs runs, shadow, holdout, récidive, élagage après changement de modèle.
+
+# Équivalents existants
+
+- [Greenlight](/veille/greenlight-dogwood.md) : boucle complète pour l'enforcement, non auto-hébergeable.
+- [AgentGuard, AgentGuardian, Sapien, LeanGuard](/veille/recherche-apprentissage-garde-fous.md) : prototypes de recherche proches.
+- [mcp-guard](/veille/mcp-guard.md) : boucle minimale observer → synthétiser → backtester, limitée à la sécurité.
+- [GEPA](/veille/gepa.md) et [ACE](/veille/ace.md) : optimisation de contexte à partir des traces.
+
+Recomposition sans cloud : [auto-hébergement](/architecture/auto-hebergement.md).
